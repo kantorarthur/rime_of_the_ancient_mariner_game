@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/0729952c-22c7-40e6-9cc8-5d69ec31db99
 
 ## Full Gameplay (Click the image - you will be redirected to the youtube video)
 
-[![Full Gameplay](https://img.youtube.com/vi/5DbbJfZq_Qg/maxresdefault.jpg)](https://www.youtube.com/watch?v=5DbbJfZq_Qg)
+<a href = "https://www.youtube.com/watch?v=5DbbJfZq_Qg"> <img width="1920" height="1080" alt="picture_with_youtube_play" src="https://github.com/user-attachments/assets/726f3694-e3c5-42e2-8c6e-d60b4f9c4020" />
 
 ## Motivation
 
